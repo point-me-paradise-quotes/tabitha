@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!--PMTP_FRESH--><meta name="pmtp-build" content="mx9ow3xwtzqgc9"><script>(function(){var V="mx9ow3xwtzqgc9",N="pmtp-"+"build",last=0;var RX=new RegExp("<meta name=\""+N+"\" content=\"([^\"]+)\"");function read(r){if(!r.ok)return"";if(!r.body||!r.body.getReader||!window.TextDecoder)return r.text();var rd=r.body.getReader(),dec=new TextDecoder(),buf="";function pump(){return rd.read().then(function(x){if(x.done)return buf;buf+=dec.decode(x.value,{stream:true});if(RX.test(buf)||buf.length>65536){try{rd.cancel()}catch(e){}return buf}return pump()})}return pump()}function go(v){var q=new URLSearchParams(location.search),t=q.get("pv")===v?(+q.get("pt")||1):0;if(t>=3)return;q.set("pv",v);q.set("pt",String(t+1));location.replace(location.pathname+"?"+q.toString()+location.hash)}function check(){var n=Date.now();if(n-last<60000||!window.fetch)return;last=n;fetch(location.pathname+"?pmtpcheck="+n,{cache:"no-store"}).then(read).then(function(t){var m=RX.exec(t||"");if(m&&m[1]!==V)go(m[1])}).catch(function(){})}if(document.readyState==="complete")setTimeout(check,1500);else addEventListener("load",function(){setTimeout(check,1500)});document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")check()});})();</script><!--/PMTP_FRESH-->
+<!--PMTP_FRESH--><meta name="pmtp-build" content="mx9pdooziklte7"><script>(function(){var V="mx9pdooziklte7",N="pmtp-"+"build",last=0;var RX=new RegExp("<meta name=\""+N+"\" content=\"([^\"]+)\"");function read(r){if(!r.ok)return"";if(!r.body||!r.body.getReader||!window.TextDecoder)return r.text();var rd=r.body.getReader(),dec=new TextDecoder(),buf="";function pump(){return rd.read().then(function(x){if(x.done)return buf;buf+=dec.decode(x.value,{stream:true});if(RX.test(buf)||buf.length>65536){try{rd.cancel()}catch(e){}return buf}return pump()})}return pump()}function go(v){var q=new URLSearchParams(location.search),t=q.get("pv")===v?(+q.get("pt")||1):0;if(t>=3)return;q.set("pv",v);q.set("pt",String(t+1));location.replace(location.pathname+"?"+q.toString()+location.hash)}function check(){var n=Date.now();if(n-last<60000||!window.fetch)return;last=n;fetch(location.pathname+"?pmtpcheck="+n,{cache:"no-store"}).then(read).then(function(t){var m=RX.exec(t||"");if(m&&m[1]!==V)go(m[1])}).catch(function(){})}if(document.readyState==="complete")setTimeout(check,1500);else addEventListener("load",function(){setTimeout(check,1500)});document.addEventListener("visibilitychange",function(){if(document.visibilityState==="visible")check()});})();</script><!--/PMTP_FRESH-->
 <meta name="googlebot" content="noindex, nofollow, noarchive, noimageindex">
 <meta name="bingbot" content="noindex, nofollow, noarchive, noimageindex">
 <meta charset="utf-8">
@@ -105,6 +105,8 @@
   .steps li::before{content:counter(s);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--teal);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
 
   .form-section{background:#fff;border-top:6px solid var(--aqua)}
+  .top-invite{background:#fff;padding:36px 0 40px;border-bottom:1px solid var(--line)}
+  .top-invite .invite{margin-top:0}
   .invite{background:var(--cream);border-radius:12px;padding:24px 22px;margin:18px 0 22px}
   .invite .big{font-family:Georgia,serif;font-size:1.45rem;color:var(--teal-dark);text-align:center;margin-bottom:.6em}
   .invite h4{font-family:Georgia,serif;color:var(--teal-dark);font-size:1.15rem;margin:1.4em 0 .5em}
@@ -134,12 +136,35 @@
   </div>
 </header>
 
-<div class="top-cta">
+<section class="top-invite">
   <div class="wrap">
-    <p>Ready to join? One person per stateroom fills in the traveler form.</p>
+    <div class="invite">
+      <p class="big">You're Officially Invited!</p>
+      <p class="big">🎉 Fifteen &amp; Fabulous at Sea! 🎉</p>
+      <p>Pack your bags and join Olga, family and friends as we celebrate a very special 15th birthday at sea! We're trading a traditional birthday party for tropical destinations, ocean views and unforgettable memories in the Caribbean.</p>
+      <p>Whether you're looking forward to relaxing by the pool, exploring tropical ports, enjoying the onboard entertainment or dancing the night away, there's something for everyone!</p>
+      <p>The best part? It's your vacation! Join the group for as much—or as little—as you'd like. We're simply looking forward to spending time together, sharing laughs and celebrating this special milestone surrounded by family and friends.</p>
+      <p>We'd love to have you there! 🌴🥳</p>
+
+      <h4>Ready to Join Us?</h4>
+      <p>I'll take care of all the cruise planning from start to finish—finding the best available stateroom for your family, answering your questions, handling your reservation and making the booking process as easy as possible.</p>
+      <p>To get started, simply complete the Torres | Cruise Group Traveler Form. Once I receive your information, I'll prepare your personalized quote and take it from there.</p>
+
+      <h4>Important Information Before Completing Your Form:</h4>
+      <ul>
+        <li>Only ONE person per stateroom needs to complete the form. This should be the responsible party who will serve as the primary contact for the reservation.</li>
+        <li>Please include the full legal names and dates of birth of everyone staying in your stateroom.</li>
+        <li>Families traveling with more than four guests will need at least two staterooms. The responsible party may complete one form for the entire family.</li>
+        <li>If requesting multiple staterooms, please clearly indicate who will be staying in each stateroom in the section requesting guest names and dates of birth.</li>
+      </ul>
+      <p>This will help me provide accurate pricing and accommodate your family's stateroom needs.</p>
+      <p>We can't wait to celebrate 15 fabulous years and make memories that will last a lifetime! 🎂🌊🚢</p>
+    </div>
+
     <a class="btn" href="https://point-me-paradise-quotes.github.io/tabitha/forms/torres-cruise-group-traveler-form-858b.html" target="_blank" rel="noopener">Open the form</a>
+    <p class="which">Trip details, stateroom prices and payment dates are further down this page.</p>
   </div>
-</div>
+</section>
 
 <!-- Overview -->
 <section>
@@ -218,11 +243,11 @@
       <h3>Stateroom for 3 adults + 1 child <span class="who">Fantastica experience · price for all four guests together</span></h3>
       <div class="table-scroll">
         <table>
-          <thead><tr><th>Stateroom</th><th class="num">Stateroom total</th><th class="num">Deposit</th><th class="num">Remaining balance</th><th class="num">Before gratuities</th><th class="num">Per person, before gratuities</th></tr></thead>
+          <thead><tr><th>Stateroom</th><th class="num">Stateroom total</th><th class="num">Deposit ($199 pp)</th><th class="num">Remaining balance</th><th class="num">Before gratuities</th><th class="num">Per person, before gratuities</th></tr></thead>
           <tbody>
-            <tr><td>Deluxe Interior (IR2, Decks 11–15)</td><td class="num">$2,975.00</td><td class="num">$597.00</td><td class="num">$2,378.00</td><td class="num">$2,499.00</td><td class="num">$624.75</td></tr>
-            <tr><td>Deluxe Ocean View (OR1, Deck 5)</td><td class="num">$3,495.00</td><td class="num">$597.00</td><td class="num">$2,898.00</td><td class="num">$3,019.00</td><td class="num">$754.75</td></tr>
-            <tr><td>Deluxe Balcony (BR2, Decks 11–12)</td><td class="num">$3,915.00</td><td class="num">$597.00</td><td class="num">$3,318.00</td><td class="num">$3,439.00</td><td class="num">$859.75</td></tr>
+            <tr><td>Deluxe Interior (IR2, Decks 11–15)</td><td class="num">$2,975.00</td><td class="num">$796.00</td><td class="num">$2,179.00</td><td class="num">$2,499.00</td><td class="num">$624.75</td></tr>
+            <tr><td>Deluxe Ocean View (OR1, Deck 5)</td><td class="num">$3,495.00</td><td class="num">$796.00</td><td class="num">$2,699.00</td><td class="num">$3,019.00</td><td class="num">$754.75</td></tr>
+            <tr><td>Deluxe Balcony (BR2, Decks 11–12)</td><td class="num">$3,915.00</td><td class="num">$796.00</td><td class="num">$3,119.00</td><td class="num">$3,439.00</td><td class="num">$859.75</td></tr>
           </tbody>
         </table>
       </div>
@@ -233,7 +258,7 @@
       <h3>Stateroom for 2 adults <span class="who">Fantastica experience · price for both guests together</span></h3>
       <div class="table-scroll">
         <table>
-          <thead><tr><th>Stateroom</th><th class="num">Stateroom total</th><th class="num">Deposit</th><th class="num">Remaining balance</th><th class="num">Before gratuities</th><th class="num">Per person, before gratuities</th></tr></thead>
+          <thead><tr><th>Stateroom</th><th class="num">Stateroom total</th><th class="num">Deposit ($199 pp)</th><th class="num">Remaining balance</th><th class="num">Before gratuities</th><th class="num">Per person, before gratuities</th></tr></thead>
           <tbody>
             <tr><td>Deluxe Interior (IR2, Decks 11–15)</td><td class="num">$1,908.00</td><td class="num">$398.00</td><td class="num">$1,510.00</td><td class="num">$1,670.00</td><td class="num">$835.00</td></tr>
             <tr><td>Deluxe Ocean View (OR1, Deck 5)</td><td class="num">$2,308.00</td><td class="num">$398.00</td><td class="num">$1,910.00</td><td class="num">$2,070.00</td><td class="num">$1,035.00</td></tr>
@@ -317,7 +342,7 @@
     <div class="table-scroll">
       <table>
         <tbody>
-          <tr><td><strong>Deposit</strong></td><td>$597.00 per stateroom for 3 adults + 1 child · $398.00 per stateroom for 2 adults. <strong>Nonrefundable.</strong> Your advisor will confirm when your deposit is due.</td></tr>
+          <tr><td><strong>Deposit</strong></td><td>$199 per person — $796.00 for a stateroom of 3 adults + 1 child, $398.00 for 2 adults. <strong>Nonrefundable.</strong> Your advisor will confirm when your deposit is due.</td></tr>
           <tr><td><strong>Final payment</strong></td><td>Due August 1, 2027 — the remaining balance shown for your stateroom.</td></tr>
           <tr><td><strong>Cancellation</strong></td><td>Cancellation terms available on request.</td></tr>
         </tbody>
@@ -341,28 +366,7 @@
 
     <h2 style="margin-top:40px">Torres | Cruise Group Traveler Form</h2>
 
-    <div class="invite">
-      <p class="big">You're Officially Invited!</p>
-      <p class="big">🎉 Fifteen &amp; Fabulous at Sea! 🎉</p>
-      <p>Pack your bags and join Olga, family and friends as we celebrate a very special 15th birthday at sea! We're trading a traditional birthday party for tropical destinations, ocean views and unforgettable memories in the Caribbean.</p>
-      <p>Whether you're looking forward to relaxing by the pool, exploring tropical ports, enjoying the onboard entertainment or dancing the night away, there's something for everyone!</p>
-      <p>The best part? It's your vacation! Join the group for as much—or as little—as you'd like. We're simply looking forward to spending time together, sharing laughs and celebrating this special milestone surrounded by family and friends.</p>
-      <p>We'd love to have you there! 🌴🥳</p>
-
-      <h4>Ready to Join Us?</h4>
-      <p>I'll take care of all the cruise planning from start to finish—finding the best available stateroom for your family, answering your questions, handling your reservation and making the booking process as easy as possible.</p>
-      <p>To get started, simply complete the Cruise Quote Request Form. Once I receive your information, I'll prepare your personalized quote and take it from there.</p>
-
-      <h4>Important Information Before Completing Your Form:</h4>
-      <ul>
-        <li>Only ONE person per stateroom needs to complete the form. This should be the responsible party who will serve as the primary contact for the reservation.</li>
-        <li>Please include the full legal names and dates of birth of everyone staying in your stateroom.</li>
-        <li>Families traveling with more than four guests will need at least two staterooms. The responsible party may complete one form for the entire family.</li>
-        <li>If requesting multiple staterooms, please clearly indicate who will be staying in each stateroom in the section requesting guest names and dates of birth.</li>
-      </ul>
-      <p>This will help me provide accurate pricing and accommodate your family's stateroom needs.</p>
-      <p>We can't wait to celebrate 15 fabulous years and make memories that will last a lifetime! 🎂🌊🚢</p>
-    </div>
+    <p>One person per stateroom fills in this form with everyone's full legal names and dates of birth.</p>
 
     <a class="btn" href="https://point-me-paradise-quotes.github.io/tabitha/forms/torres-cruise-group-traveler-form-858b.html" target="_blank" rel="noopener">Open the form</a>
     <p class="which">This is the only thing to fill in. It opens in a new tab and collects your travelers' names, dates of birth, contact details and stateroom preferences — there's nothing to approve or pay on this page.</p>
